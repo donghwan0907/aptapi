@@ -11,7 +11,7 @@ debug_mode = os.getenv("serviceKey")
 
 #print(SERVICE_KEY)
 
-def fetch_apy_trade(LAWD_CD,DEAL_YMD):
+def fetch_apt_trade(LAWD_CD,DEAL_YMD):
     # LAWD_CD="27260"
     # DEAL_YMD="202606"
     serviceKey=SERVICE_KEY
